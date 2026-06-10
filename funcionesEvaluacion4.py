@@ -1,4 +1,5 @@
 def validar_Pass(usuario):
+    passUsuario=input("ingrese contraseña: ")
     if len(passUsuario)<8:
         print("la contraseña debe ser mayor a 8 caracteres y alfanumerico")
         return False

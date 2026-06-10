@@ -1,3 +1,4 @@
+import funcionesEvaluacion4 as fn
 usuario={
 }
 
@@ -15,11 +16,11 @@ while True:
             print("la opcion debe ser un numero del 1 al 4")
     match opcion:
         case 1:
-            ingresar_Usuario(usuario)
+            fn.ingresar_Usuario(usuario)
         case 2:
-            buscar_Usuario(usuario)
+            fn.buscar_Usuario(usuario)
         case 3:
-            eliminar_usuario(usuario)
+            fn.eliminar_usuario(usuario)
         case 4:
             print("saliendo")
             break
